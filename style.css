@@ -1,0 +1,85 @@
+/* General page setup */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+  text-align: center;
+  padding: 50px;
+  margin: 0;
+  color: #333;
+}
+
+/* Title and text */
+h1 {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  margin-top: 5px;
+  color: #444;
+}
+
+/* The color box */
+#colorBox {
+  width: 250px;
+  height: 250px;
+  background-color: lightblue; /* Default color */
+  margin: 30px auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.5s ease, transform 0.3s ease;
+  position: relative;
+}
+
+/* 🖼️ The image inside the box */
+#nailongImage {
+  width: 120px;
+  height: 120px;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* ✨ Image hover effect */
+#colorBox:hover #nailongImage {
+  transform: scale(1.1);
+}
+
+/* The button design */
+button {
+  padding: 12px 25px;
+  background-color: #007BFF;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #6a11cb;
+  transform: scale(1.1);
+}
+
+/* Counter text */
+#count {
+  font-weight: bold;
+  color: #6a11cb;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #333;
+  opacity: 0.8;
+}
